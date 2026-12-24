@@ -1,7 +1,7 @@
 class Hiddengems < Formula
   desc "Search your own files by meaning and ask questions about them, offline"
   homepage "https://github.com/elixirfuse/hiddengems"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
@@ -9,16 +9,16 @@ class Hiddengems < Formula
     # For the ONNX Runtime that comes with it.
     depends_on macos: :sonoma
     on_arm do
-      url "https://github.com/elixirfuse/hiddengems/releases/download/v0.1.0/hgem-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "df1605d61f67e70038a6102c1fb764bfa7f0839edb4be14276f9b9330d6aed90"
+      url "https://github.com/elixirfuse/hiddengems/releases/download/v0.1.1/hgem-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "073356cfe011d2ff57223a6b789774b1f1ecfc3c86950d3cdb7c9ebdd6315618"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/elixirfuse/hiddengems/releases/download/v0.1.0/hgem-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e4cc4893d250778ee6467ddf63f33a75fefa289ce8e4f04843b84c97359060bd"
+      url "https://github.com/elixirfuse/hiddengems/releases/download/v0.1.1/hgem-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2105e53ae21b0c00108ed843fbce5e9170029c935a584afb7ae1a6ac036073d4"
     end
   end
 

@@ -1,6 +1,6 @@
 cask "hiddengems" do
-  version "0.1.0"
-  sha256 "595adfb3349e49446d5416df192da6346c57b410bb2be8f3e4b857a623f31aa0"
+  version "0.1.1"
+  sha256 "a90b0b4df99a3f7be7209594c01e22ad17683a3c41418877c39c58d9527f0bb5"
 
   url "https://github.com/elixirfuse/hiddengems/releases/download/v#{version}/hiddengems_#{version}_aarch64.dmg"
   name "hiddengems"
